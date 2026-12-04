@@ -44,7 +44,7 @@ export const projects: Project[] = [
 		description:
 			"Plataforma para criadores independentes transformarem ideias, arte e narrativas em publicações autorais.",
 		stack: "Next.js, TypeScript e Tailwind CSS.",
-		redirect: "https://geracao-zine.vercel.app",
+		redirect: "https://geracaozine.com.br",
 		live: true,
 	},
 	{
