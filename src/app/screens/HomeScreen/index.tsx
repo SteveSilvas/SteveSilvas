@@ -1,9 +1,14 @@
-"use client";
 import Image from "next/image";
 import Link from "next/link";
 import { FaEnvelope, FaGithub, FaLinkedin, FaArrowRight } from "react-icons/fa";
 import profilePic from "@/assets/steve_lado.png";
 import MainContainer from "@/Components/MainContainer";
+import ProjectsSection from "@/Components/Sections/ProjectsSection";
+import ExperienceSection from "@/Components/Sections/ExperienceSection";
+import TrainingSection from "@/Components/Sections/TrainingSection";
+import SkillsSection from "@/Components/Sections/SkillsSection";
+import CertificationsTeaser from "@/Components/Sections/CertificationsTeaser";
+import ContactCta from "@/Components/Sections/ContactCta";
 
 const stack = ["React", "Next.js", "TypeScript", ".NET", "Node.js"];
 
@@ -33,7 +38,7 @@ const HomeScreen = () => {
 					<div className="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-sage-tint blur-3xl" />
 				</div>
 
-				<div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-14 sm:px-6 lg:min-h-[calc(100dvh-5rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-16">
+				<div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-14 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-16">
 					<div className="flex flex-col items-center text-center lg:items-start lg:text-left">
 						<span className="chip chip-clay">
 							<span className="h-1.5 w-1.5 rounded-full bg-clay-deep" />
@@ -63,12 +68,12 @@ const HomeScreen = () => {
 						</ul>
 
 						<div className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-							<Link href="/screens/Projects" className="btn btn-primary group">
+							<Link href="/#projetos" className="btn btn-primary group">
 								Explorar projetos
 								<FaArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
 							</Link>
 
-							<Link href="/screens/Contact" className="btn btn-outline">
+							<Link href="/#contato" className="btn btn-outline">
 								<FaEnvelope />
 								Entre em contato
 							</Link>
@@ -121,6 +126,13 @@ const HomeScreen = () => {
 					</div>
 				</div>
 			</section>
+
+			<ProjectsSection />
+			<ExperienceSection />
+			<TrainingSection />
+			<SkillsSection />
+			<CertificationsTeaser />
+			<ContactCta />
 		</MainContainer>
 	);
 };

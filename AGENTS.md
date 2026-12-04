@@ -14,3 +14,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - `clay-deep` (#974e34) é a cor de texto e de botões (contraste AA); `clay` (#c67b5c) e `sage` (#7e9b82) são decorativas.
 - Logotipo "Fita": S de traço contínuo com gradiente clay → sage, em `src/Components/Logo`. Use `<Logo idPrefix="..." />` com um `idPrefix` único por instância (o gradiente é referenciado por id).
 - Favicon em `src/app/icon.svg`.
+
+## Estrutura do site
+
+- A home é a landing: hero + seções `#projetos`, `#experiencia`, `#formacao`, `#habilidades` (componentes em `src/Components/Sections`) + chamada para certificados e contato.
+- Páginas próprias: `/screens/About`, `/screens/Certifications`, `/screens/Contact` e o catálogo completo em `/screens/Projects`.
+- As rotas antigas `/screens/Experiences`, `/screens/Training` e `/screens/Habilities` redirecionam para as âncoras (ver `next.config.ts`).
+- Conteúdo compartilhado entre seções e páginas fica em `src/data` (projetos, experiências, formação, habilidades).

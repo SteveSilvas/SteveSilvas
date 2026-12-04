@@ -10,11 +10,11 @@ interface Props {
 
 const navItems = [
 	{ href: "/screens/About", label: "Sobre" },
-	{ href: "/screens/Projects", label: "Projetos" },
-	{ href: "/screens/Training", label: "Formação" },
+	{ href: "/#projetos", label: "Projetos" },
+	{ href: "/#formacao", label: "Formação" },
 	{ href: "/screens/Certifications", label: "Certificados" },
-	{ href: "/screens/Experiences", label: "Experiências" },
-	{ href: "/screens/Habilities", label: "Habilidades" },
+	{ href: "/#experiencia", label: "Experiências" },
+	{ href: "/#habilidades", label: "Habilidades" },
 	{ href: "/screens/Contact", label: "Contatos" },
 ];
 

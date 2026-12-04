@@ -1,25 +1,64 @@
 "use client";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BsWhatsapp } from "react-icons/bs";
 
-const navItems = [
+type NavItem = {
+	href: string;
+	label: string;
+	section?: string;
+	page?: string;
+};
+
+const navItems: NavItem[] = [
 	{ href: "/screens/About", label: "Sobre" },
-	{ href: "/screens/Projects", label: "Projetos" },
-	{ href: "/screens/Training", label: "Formação" },
+	{ href: "/#projetos", label: "Projetos", section: "projetos", page: "/screens/Projects" },
+	{ href: "/#formacao", label: "Formação", section: "formacao" },
 	{ href: "/screens/Certifications", label: "Certificados" },
-	{ href: "/screens/Experiences", label: "Experiências" },
-	{ href: "/screens/Habilities", label: "Habilidades" },
+	{ href: "/#experiencia", label: "Experiências", section: "experiencia" },
+	{ href: "/#habilidades", label: "Habilidades", section: "habilidades" },
 	{ href: "/screens/Contact", label: "Contatos" },
 ];
 
 const NavbarLinksDesktop = () => {
 	const pathname = usePathname();
+	const [activeSection, setActiveSection] = useState<string | null>(null);
+	const visibleSections = useRef<Set<string>>(new Set());
+
+	useEffect(() => {
+		if (pathname !== "/") return;
+
+		const sectionIds = ["projetos", "experiencia", "formacao", "habilidades"];
+		const sections = sectionIds
+			.map((id) => document.getElementById(id))
+			.filter((element): element is HTMLElement => element !== null);
+		const visible = visibleSections.current;
+		visible.clear();
+
+		const observer = new IntersectionObserver(
+			(entries) => {
+				entries.forEach((entry) => {
+					if (entry.isIntersecting) visible.add(entry.target.id);
+					else visible.delete(entry.target.id);
+				});
+				setActiveSection(sectionIds.find((id) => visible.has(id)) ?? null);
+			},
+			{ rootMargin: "-45% 0px -50% 0px" },
+		);
+
+		sections.forEach((section) => observer.observe(section));
+		return () => observer.disconnect();
+	}, [pathname]);
 
 	return (
 		<nav className="hidden items-center gap-1 md:flex lg:gap-2">
 			{navItems.map((item) => {
-				const isActive = pathname === item.href;
+				const isActive =
+					pathname === item.page ||
+					(item.section
+						? pathname === "/" && activeSection === item.section
+						: pathname === item.href);
 
 				return (
 					<Link
