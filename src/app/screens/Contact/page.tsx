@@ -50,7 +50,7 @@ const Contact: React.FC = () => {
 							rel="noopener noreferrer"
 							className="surface surface-hover flex items-center gap-4 p-5"
 						>
-							<span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-wine-tint text-lg text-wine">
+							<span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-clay-tint text-lg text-clay-deep">
 								{contact.icon}
 							</span>
 							<span className="flex min-w-0 flex-col">

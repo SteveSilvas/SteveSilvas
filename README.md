@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/steve-silva-752563226/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Solicitar_orçamento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511997681306?text=Ol%C3%A1%20Steve!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto)
 [![E-mail](https://img.shields.io/badge/E--mail-Falar_agora-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:steve.evets00@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver_online-8B1E1E?style=for-the-badge&logo=vercel&logoColor=white)](http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver_online-974E34?style=for-the-badge&logo=vercel&logoColor=white)](http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/)
 
 </div>
 
@@ -264,8 +264,8 @@ práticas de código.
 ![Repositórios](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSteveSilvas&query=%24.public_repos&label=Reposit%C3%B3rios&color=blue&style=social)
 ![Estrelas](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FSteveSilvas%2Frepos%3Fper_page%3D100&query=%24%5B%3A%5D.stargazers_count&label=Estrelas%20recebidas&color=yellow&style=social)
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=SteveSilvas&show_icons=true&hide_border=true&title_color=8B1E1E&icon_color=E1A937&text_color=333333&rank_icon=github" alt="Estatísticas do GitHub" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SteveSilvas&layout=compact&hide_border=true&title_color=8B1E1E&text_color=333333&langs_count=8" alt="Linguagens mais usadas" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=SteveSilvas&show_icons=true&hide_border=true&title_color=974E34&icon_color=7E9B82&text_color=333333&rank_icon=github" alt="Estatísticas do GitHub" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SteveSilvas&layout=compact&hide_border=true&title_color=974E34&text_color=333333&langs_count=8" alt="Linguagens mais usadas" />
 
 </div>
 

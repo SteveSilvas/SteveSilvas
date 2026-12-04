@@ -1,7 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
-import logotipo from "@/assets/logotipo.png";
+import Logo from "@/Components/Logo";
 
 const socialLinks = [
 	{ label: "GitHub", href: "https://github.com/SteveSilvas", icon: FaGithub },
@@ -18,13 +17,12 @@ const Footer = () => {
 		<footer className="mt-auto border-t border-line bg-white/70">
 			<div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:px-6 md:grid-cols-[1.2fr_1fr_1fr] md:gap-8 lg:px-8">
 				<div className="flex flex-col gap-4">
-					<Image
-						src={logotipo}
-						alt="Steve Silva"
-						width={200}
-						height={200}
-						className="h-20 w-auto self-start"
-					/>
+					<Logo
+                                        	idPrefix="footer"
+                                        	markClassName="h-14 w-14"
+                                        	wordClassName="text-[0.95rem]"
+                                        	className="self-start"
+                                        />
 					<p className="max-w-xs text-sm leading-relaxed text-ink-soft">
 						Desenvolvedor Full Stack em São Paulo. Construo produtos digitais
 						do banco de dados à interface.
@@ -35,25 +33,25 @@ const Footer = () => {
 					<strong className="eyebrow">Navegar</strong>
 					<nav className="flex flex-col gap-2 text-sm">
 						<Link
-							className="w-fit text-ink-soft transition-colors hover:text-wine"
+							className="w-fit text-ink-soft transition-colors hover:text-clay-deep"
 							href="/screens/About"
 						>
 							Sobre
 						</Link>
 						<Link
-							className="w-fit text-ink-soft transition-colors hover:text-wine"
+							className="w-fit text-ink-soft transition-colors hover:text-clay-deep"
 							href="/screens/Projects"
 						>
 							Projetos
 						</Link>
 						<Link
-							className="w-fit text-ink-soft transition-colors hover:text-wine"
+							className="w-fit text-ink-soft transition-colors hover:text-clay-deep"
 							href="/screens/Certifications"
 						>
 							Certificados
 						</Link>
 						<Link
-							className="w-fit text-ink-soft transition-colors hover:text-wine"
+							className="w-fit text-ink-soft transition-colors hover:text-clay-deep"
 							href="/screens/Contact"
 						>
 							Contatos
@@ -67,7 +65,7 @@ const Footer = () => {
 						{socialLinks.map(({ label, href, icon: Icon }) => (
 							<Link
 								key={label}
-								className="flex w-fit items-center gap-2 text-ink-soft transition-colors hover:text-wine"
+								className="flex w-fit items-center gap-2 text-ink-soft transition-colors hover:text-clay-deep"
 								href={href}
 								target={href.startsWith("http") ? "_blank" : undefined}
 								rel="noopener noreferrer"

@@ -28,7 +28,7 @@ const NavbarLinksDesktop = () => {
 						aria-current={isActive ? "page" : undefined}
 						className={`rounded-full px-3 py-2 text-sm font-medium transition-colors duration-200 lg:px-4 ${
 							isActive
-								? "bg-wine-tint text-wine"
+								? "bg-clay-tint text-clay-deep"
 								: "text-ink-soft hover:bg-white hover:text-ink"
 						}`}
 					>

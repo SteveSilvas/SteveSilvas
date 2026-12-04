@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="28" fill="#FAF6F0"/>
+  <defs>
+    <linearGradient id="fita" x1="0.08" y1="0.05" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#C67B5C"/>
+      <stop offset="1" stop-color="#7E9B82"/>
+    </linearGradient>
+  </defs>
+  <path d="M88 36C88 21 70 14 56 20C41 26 38 44 51 53L70 65C83 74 80 92 65 98C50 104 33 96 33 80" fill="none" stroke="url(#fita)" stroke-width="15" stroke-linecap="round"/>
+</svg>

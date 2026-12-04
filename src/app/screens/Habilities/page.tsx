@@ -61,10 +61,10 @@ const Habilities: React.FC = () => {
 					{skillGroups.map((group) => (
 						<section key={group.title} className="surface surface-hover p-6">
 							<h2 className="text-base font-bold text-ink">{group.title}</h2>
-							<span className="mt-3 block h-0.5 w-8 rounded-full bg-gold/60" />
+							<span className="mt-3 block h-0.5 w-8 rounded-full bg-sage" />
 							<ul className="mt-4 flex flex-wrap gap-1.5">
 								{group.skills.map((skill) => (
-									<li key={skill} className="chip chip-wine">
+									<li key={skill} className="chip chip-clay">
 										{skill}
 									</li>
 								))}

@@ -1,6 +1,5 @@
-import Image from "next/image";
 import Link from "next/link";
-import logotipo from "@/assets/logotipo.png";
+import Logo from "@/Components/Logo";
 
 interface Props {
 	onClose: () => void;
@@ -9,17 +8,11 @@ interface Props {
 const NavbarLogo: React.FC<Props> = ({ onClose }) => (
 	<Link
 		href="/"
+		aria-label="Steve Silva — página inicial"
 		className="flex-shrink-0 transition-opacity duration-200 hover:opacity-80"
 		onClick={onClose}
 	>
-		<Image
-			src={logotipo}
-			alt="Logotipo Steve Silva"
-			width={160}
-			height={160}
-			className="h-9 w-auto md:h-11"
-			priority
-		/>
+		<Logo idPrefix="nav" />
 	</Link>
 );
 

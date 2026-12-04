@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Raleway } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/Components/Navbar";
@@ -13,6 +13,10 @@ const raleway = Raleway({
 export const metadata: Metadata = {
 	title: "Steve Silva",
 	description: "Portfólio de Steve Silva",
+};
+
+export const viewport: Viewport = {
+	themeColor: "#faf6f0",
 };
 
 export default function RootLayout({

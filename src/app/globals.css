@@ -1,18 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-	--color-paper: #fbfaf7;
-	--color-surface: #ffffff;
-	--color-ink: #1e1b18;
-	--color-ink-soft: #5b544c;
-	--color-line: #ece6dd;
-	--color-wine: #8b1e1e;
-	--color-wine-soft: #a63b3b;
-	--color-wine-tint: #f8edeb;
-	--color-gold: #b9873c;
-	--color-gold-tint: #f9f2e4;
-	--color-slate: #3f5b74;
-	--color-slate-tint: #eef2f6;
+	--color-paper: #faf6f0;
+	--color-surface: #fffdf9;
+	--color-ink: #2c2622;
+	--color-ink-soft: #6e635a;
+	--color-line: #eae0d5;
+	--color-clay: #c67b5c;
+	--color-clay-deep: #974e34;
+	--color-clay-hover: #7e3f29;
+	--color-clay-tint: #f5e3d8;
+	--color-sage: #7e9b82;
+	--color-sage-deep: #4e6e53;
+	--color-sage-tint: #e3ede3;
+	--color-sand: #d9c3a1;
+	--color-sand-tint: #f6efe3;
 }
 
 @theme inline {
@@ -37,12 +39,12 @@ body {
 }
 
 ::selection {
-	background-color: var(--color-wine-tint);
-	color: var(--color-wine);
+	background-color: var(--color-clay-tint);
+	color: var(--color-clay-deep);
 }
 
 :where(a, button, [tabindex]):focus-visible {
-	outline: 2px solid var(--color-wine);
+	outline: 2px solid var(--color-clay-deep);
 	outline-offset: 3px;
 }
 
@@ -52,8 +54,8 @@ body {
 		border: 1px solid var(--color-line);
 		border-radius: 1.5rem;
 		box-shadow:
-		0 1px 2px rgb(30 27 24 / 0.04),
-		0 18px 36px -28px rgb(30 27 24 / 0.35);
+		0 1px 2px rgb(44 38 34 / 0.04),
+		0 18px 36px -28px rgb(44 38 34 / 0.35);
 	}
 
 	.surface-hover {
@@ -65,10 +67,10 @@ body {
 
 	.surface-hover:hover {
 		transform: translateY(-3px);
-		border-color: rgb(139 30 30 / 0.18);
+		border-color: rgb(151 78 52 / 0.2);
 		box-shadow:
-		0 2px 4px rgb(30 27 24 / 0.04),
-		0 24px 40px -28px rgb(30 27 24 / 0.4);
+		0 2px 4px rgb(44 38 34 / 0.04),
+		0 24px 40px -28px rgb(44 38 34 / 0.4);
 	}
 
 	.chip {
@@ -76,8 +78,8 @@ body {
 		align-items: center;
 		gap: 0.35rem;
 		border-radius: 9999px;
-		background-color: var(--color-gold-tint);
-		color: #6d4c18;
+		background-color: var(--color-sand-tint);
+		color: #7a5636;
 		font-size: 0.78rem;
 		font-weight: 600;
 		line-height: 1.4;
@@ -85,14 +87,14 @@ body {
 		white-space: nowrap;
 	}
 
-	.chip-wine {
-		background-color: var(--color-wine-tint);
-		color: var(--color-wine);
+	.chip-clay {
+		background-color: var(--color-clay-tint);
+		color: var(--color-clay-deep);
 	}
 
-	.chip-slate {
-		background-color: var(--color-slate-tint);
-		color: var(--color-slate);
+	.chip-sage {
+		background-color: var(--color-sage-tint);
+		color: var(--color-sage-deep);
 	}
 
 	.btn {
@@ -116,13 +118,13 @@ body {
 	}
 
 	.btn-primary {
-		background-color: var(--color-wine);
+		background-color: var(--color-clay-deep);
 		color: #fff;
-		box-shadow: 0 12px 24px -18px rgb(139 30 30 / 0.9);
+		box-shadow: 0 12px 24px -18px rgb(151 78 52 / 0.9);
 	}
 
 	.btn-primary:hover {
-		background-color: var(--color-wine-soft);
+		background-color: var(--color-clay-hover);
 	}
 
 	.btn-outline {
@@ -132,8 +134,8 @@ body {
 	}
 
 	.btn-outline:hover {
-		border-color: rgb(139 30 30 / 0.28);
-		color: var(--color-wine);
+		border-color: rgb(198 123 92 / 0.35);
+		color: var(--color-clay-deep);
 	}
 
 	.eyebrow {
@@ -141,7 +143,7 @@ body {
 		font-weight: 700;
 		letter-spacing: 0.18em;
 		text-transform: uppercase;
-		color: var(--color-gold);
+		color: var(--color-sage-deep);
 	}
 }
 

@@ -36,7 +36,7 @@ const NavbarLinksMobile: React.FC<Props> = ({ isOpen, setIsOpen }) => {
 						aria-current={pathname === item.href ? "page" : undefined}
 						className={`rounded-xl px-4 py-3 text-base font-medium transition-colors duration-200 ${
 							pathname === item.href
-								? "bg-wine-tint text-wine"
+								? "bg-clay-tint text-clay-deep"
 								: "text-ink-soft hover:bg-white hover:text-ink"
 						}`}
 					>

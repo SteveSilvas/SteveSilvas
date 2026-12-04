@@ -17,7 +17,7 @@ const About: React.FC = () => {
 			<div className="w-full max-w-5xl px-5 py-12 sm:px-6 md:py-16 lg:px-8">
 				<div className="surface grid gap-10 p-6 sm:p-10 md:grid-cols-[auto_1fr] md:items-start md:gap-12 md:p-12">
 					<div className="mx-auto w-40 sm:w-48 md:mx-0 md:w-56">
-						<div className="rounded-full bg-linear-to-tr from-gold-tint to-wine-tint p-1.5">
+						<div className="rounded-full bg-linear-to-tr from-sand-tint to-clay-tint p-1.5">
 							<div className="relative aspect-square overflow-hidden rounded-full bg-white">
 								<Image
 									src={profilePic}

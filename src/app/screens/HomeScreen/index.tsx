@@ -28,20 +28,20 @@ const HomeScreen = () => {
 		<MainContainer>
 			<section className="relative w-full overflow-hidden">
 				<div aria-hidden className="pointer-events-none absolute inset-0">
-					<div className="absolute -left-32 top-0 h-72 w-72 rounded-full bg-gold-tint blur-3xl" />
-					<div className="absolute -right-24 top-1/4 h-80 w-80 rounded-full bg-wine-tint blur-3xl" />
-					<div className="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-slate-tint blur-3xl" />
+					<div className="absolute -left-32 top-0 h-72 w-72 rounded-full bg-sand-tint blur-3xl" />
+					<div className="absolute -right-24 top-1/4 h-80 w-80 rounded-full bg-clay-tint blur-3xl" />
+					<div className="absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-sage-tint blur-3xl" />
 				</div>
 
 				<div className="relative mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-14 sm:px-6 lg:min-h-[calc(100dvh-5rem)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-16">
 					<div className="flex flex-col items-center text-center lg:items-start lg:text-left">
-						<span className="chip chip-wine">
-							<span className="h-1.5 w-1.5 rounded-full bg-wine" />
+						<span className="chip chip-clay">
+							<span className="h-1.5 w-1.5 rounded-full bg-clay-deep" />
 							Disponível para projetos
 						</span>
 
 						<h1 className="mt-6 text-5xl font-black leading-[1.05] tracking-tight text-ink sm:text-6xl xl:text-7xl">
-							Steve <span className="text-wine">Silva</span>
+							Steve <span className="text-clay-deep">Silva</span>
 						</h1>
 
 						<p className="mt-4 text-lg font-medium text-ink-soft md:text-xl">
@@ -82,7 +82,7 @@ const HomeScreen = () => {
 									target={href.startsWith("http") ? "_blank" : undefined}
 									rel="noopener noreferrer"
 									aria-label={label}
-									className="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-white text-ink-soft transition-colors duration-200 hover:border-wine/25 hover:text-wine"
+									className="flex h-11 w-11 items-center justify-center rounded-full border border-line bg-white text-ink-soft transition-colors duration-200 hover:border-clay-deep/25 hover:text-clay-deep"
 								>
 									<Icon className="text-lg" />
 								</a>
@@ -91,7 +91,7 @@ const HomeScreen = () => {
 					</div>
 
 					<div className="mx-auto w-full max-w-sm">
-						<div className="surface bg-linear-to-b from-gold-tint/80 to-white p-2">
+						<div className="surface bg-linear-to-b from-sand-tint/80 to-white p-2">
 							<div className="overflow-hidden rounded-[1.4rem] bg-white">
 								<Image
 									src={profilePic}
@@ -109,7 +109,7 @@ const HomeScreen = () => {
 							{stats.map((stat) => (
 								<div key={stat.label} className="flex flex-col">
 									<dt className="sr-only">{stat.label}</dt>
-									<dd className="text-xl font-bold text-wine md:text-2xl">
+									<dd className="text-xl font-bold text-clay-deep md:text-2xl">
 										{stat.value}
 									</dd>
 									<dd className="mt-1 text-[0.7rem] leading-snug text-ink-soft md:text-xs">
