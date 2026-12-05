@@ -315,10 +315,10 @@ npm run lint       # análise de código com ESLint
 src/
 ├── app/                  # rotas (App Router)
 │   ├── layout.tsx        # layout raiz (Navbar + Footer)
-│   ├── page.tsx          # home
-│   └── screens/          # About, Projects, Training, Certifications,
-│                         # Experiences, Habilities, Contact
-├── Components/           # componentes reutilizáveis (Navbar, Footer, ...)
+│   ├── page.tsx          # home (landing com seções e âncoras)
+│   └── screens/          # About, Projects, Certifications, Contact
+├── Components/           # Navbar, Footer, ProjectCard e seções da landing
+├── data/                 # conteúdo do site (projetos, experiências, ...)
 └── assets/               # imagens, projetos e certificados
 ```
 

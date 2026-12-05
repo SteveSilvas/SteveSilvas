@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BsWhatsapp } from "react-icons/bs";
+import { site } from "@/data/site";
 
 const ContactCta = () => (
 	<section id="contato" className="w-full scroll-mt-24 border-t border-line/70 bg-white/50">
@@ -14,7 +15,7 @@ const ContactCta = () => (
 
 			<div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
 				<a
-					href="https://wa.me/5511997681306"
+					href={site.whatsappUrl}
 					target="_blank"
 					rel="noopener noreferrer"
 					className="btn btn-primary"

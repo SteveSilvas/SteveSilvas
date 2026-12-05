@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FaEnvelope, FaGithub, FaLinkedin, FaArrowRight } from "react-icons/fa";
+import { FaEnvelope, FaArrowRight } from "react-icons/fa";
 import profilePic from "@/assets/steve_lado.png";
 import MainContainer from "@/Components/MainContainer";
 import ProjectsSection from "@/Components/Sections/ProjectsSection";
@@ -9,23 +9,15 @@ import TrainingSection from "@/Components/Sections/TrainingSection";
 import SkillsSection from "@/Components/Sections/SkillsSection";
 import CertificationsTeaser from "@/Components/Sections/CertificationsTeaser";
 import ContactCta from "@/Components/Sections/ContactCta";
+import { socialContacts } from "@/data/contacts";
+import { certificates } from "@/data/certifications";
 
 const stack = ["React", "Next.js", "TypeScript", ".NET", "Node.js"];
 
 const stats = [
 	{ value: "4+", label: "anos de experiência" },
 	{ value: "35+", label: "repositórios públicos" },
-	{ value: "20+", label: "certificações" },
-];
-
-const socials = [
-	{ label: "GitHub", href: "https://github.com/SteveSilvas", icon: FaGithub },
-	{
-		label: "LinkedIn",
-		href: "https://www.linkedin.com/in/steve-silva-752563226/",
-		icon: FaLinkedin,
-	},
-	{ label: "E-mail", href: "mailto:steve.evets00@gmail.com", icon: FaEnvelope },
+	{ value: String(certificates.length), label: "certificações" },
 ];
 
 const HomeScreen = () => {
@@ -80,7 +72,7 @@ const HomeScreen = () => {
 						</div>
 
 						<div className="mt-8 flex items-center gap-3">
-							{socials.map(({ label, href, icon: Icon }) => (
+							{socialContacts.map(({ label, href, icon: Icon }) => (
 								<a
 									key={label}
 									href={href}

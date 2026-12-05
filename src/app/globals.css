@@ -15,6 +15,7 @@
 	--color-sage-tint: #e3ede3;
 	--color-sand: #d9c3a1;
 	--color-sand-tint: #f6efe3;
+	--color-sand-deep: #7a5636;
 }
 
 @theme inline {
@@ -54,8 +55,8 @@ body {
 		border: 1px solid var(--color-line);
 		border-radius: 1.5rem;
 		box-shadow:
-		0 1px 2px rgb(44 38 34 / 0.04),
-		0 18px 36px -28px rgb(44 38 34 / 0.35);
+		0 1px 2px color-mix(in srgb, var(--color-ink) 4%, transparent),
+		0 18px 36px -28px color-mix(in srgb, var(--color-ink) 35%, transparent);
 	}
 
 	.surface-hover {
@@ -67,10 +68,10 @@ body {
 
 	.surface-hover:hover {
 		transform: translateY(-3px);
-		border-color: rgb(151 78 52 / 0.2);
+		border-color: color-mix(in srgb, var(--color-clay-deep) 20%, transparent);
 		box-shadow:
-		0 2px 4px rgb(44 38 34 / 0.04),
-		0 24px 40px -28px rgb(44 38 34 / 0.4);
+		0 2px 4px color-mix(in srgb, var(--color-ink) 4%, transparent),
+		0 24px 40px -28px color-mix(in srgb, var(--color-ink) 40%, transparent);
 	}
 
 	.chip {
@@ -79,7 +80,7 @@ body {
 		gap: 0.35rem;
 		border-radius: 9999px;
 		background-color: var(--color-sand-tint);
-		color: #7a5636;
+		color: var(--color-sand-deep);
 		font-size: 0.78rem;
 		font-weight: 600;
 		line-height: 1.4;
@@ -120,7 +121,7 @@ body {
 	.btn-primary {
 		background-color: var(--color-clay-deep);
 		color: #fff;
-		box-shadow: 0 12px 24px -18px rgb(151 78 52 / 0.9);
+		box-shadow: 0 12px 24px -18px color-mix(in srgb, var(--color-clay-deep) 90%, transparent);
 	}
 
 	.btn-primary:hover {
@@ -134,7 +135,7 @@ body {
 	}
 
 	.btn-outline:hover {
-		border-color: rgb(198 123 92 / 0.35);
+		border-color: color-mix(in srgb, var(--color-clay) 35%, transparent);
 		color: var(--color-clay-deep);
 	}
 

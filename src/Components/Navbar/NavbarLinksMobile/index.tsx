@@ -2,23 +2,15 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BsWhatsapp } from "react-icons/bs";
+import { navItems } from "@/data/navigation";
+import { site } from "@/data/site";
 
-interface Props {
+interface INavbarLinksMobileProps {
 	isOpen: boolean;
 	setIsOpen: (open: boolean) => void;
 }
 
-const navItems = [
-	{ href: "/screens/About", label: "Sobre" },
-	{ href: "/#projetos", label: "Projetos" },
-	{ href: "/#formacao", label: "Formação" },
-	{ href: "/screens/Certifications", label: "Certificados" },
-	{ href: "/#experiencia", label: "Experiências" },
-	{ href: "/#habilidades", label: "Habilidades" },
-	{ href: "/screens/Contact", label: "Contatos" },
-];
-
-const NavbarLinksMobile: React.FC<Props> = ({ isOpen, setIsOpen }) => {
+const NavbarLinksMobile: React.FC<INavbarLinksMobileProps> = ({ isOpen, setIsOpen }) => {
 	const pathname = usePathname();
 
 	return (
@@ -45,7 +37,7 @@ const NavbarLinksMobile: React.FC<Props> = ({ isOpen, setIsOpen }) => {
 				))}
 
 				<Link
-					href="https://api.whatsapp.com/send?phone=5511997681306"
+					href={site.whatsappUrl}
 					target="_blank"
 					rel="noopener noreferrer"
 					onClick={() => setIsOpen(false)}

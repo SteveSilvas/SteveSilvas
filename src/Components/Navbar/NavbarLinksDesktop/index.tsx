@@ -3,23 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BsWhatsapp } from "react-icons/bs";
-
-type NavItem = {
-	href: string;
-	label: string;
-	section?: string;
-	page?: string;
-};
-
-const navItems: NavItem[] = [
-	{ href: "/screens/About", label: "Sobre" },
-	{ href: "/#projetos", label: "Projetos", section: "projetos", page: "/screens/Projects" },
-	{ href: "/#formacao", label: "Formação", section: "formacao" },
-	{ href: "/screens/Certifications", label: "Certificados" },
-	{ href: "/#experiencia", label: "Experiências", section: "experiencia" },
-	{ href: "/#habilidades", label: "Habilidades", section: "habilidades" },
-	{ href: "/screens/Contact", label: "Contatos" },
-];
+import { navItems } from "@/data/navigation";
+import { site } from "@/data/site";
 
 const NavbarLinksDesktop = () => {
 	const pathname = usePathname();
@@ -77,7 +62,7 @@ const NavbarLinksDesktop = () => {
 			})}
 
 			<Link
-				href="https://api.whatsapp.com/send?phone=5511997681306"
+				href={site.whatsappUrl}
 				target="_blank"
 				rel="noopener noreferrer"
 				className="btn btn-primary ml-2 px-5 py-2.5 text-sm"

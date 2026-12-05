@@ -1,16 +1,6 @@
 import Link from "next/link";
-import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import Logo from "@/Components/Logo";
-
-const socialLinks = [
-	{ label: "GitHub", href: "https://github.com/SteveSilvas", icon: FaGithub },
-	{
-		label: "LinkedIn",
-		href: "https://www.linkedin.com/in/steve-silva-752563226/",
-		icon: FaLinkedin,
-	},
-	{ label: "E-mail", href: "mailto:steve.evets00@gmail.com", icon: FaEnvelope },
-];
+import { socialContacts } from "@/data/contacts";
 
 const Footer = () => {
 	return (
@@ -62,7 +52,7 @@ const Footer = () => {
 				<div className="flex flex-col gap-3">
 					<strong className="eyebrow">Contato</strong>
 					<div className="flex flex-col gap-2 text-sm">
-						{socialLinks.map(({ label, href, icon: Icon }) => (
+						{socialContacts.map(({ label, href, icon: Icon }) => (
 							<Link
 								key={label}
 								className="flex w-fit items-center gap-2 text-ink-soft transition-colors hover:text-clay-deep"
