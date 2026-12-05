@@ -29,7 +29,13 @@ const Navbar: React.FC = () => {
 		<>
 			<NavbarOverlay isOpen={isOpen} onClose={() => setIsOpen(false)} />
 
-			<div className="border-b border-line/80 bg-paper/85 backdrop-blur-md">
+			{/* Acima do overlay (z-40): a barra e o menu ficam nítidos sobre o véu. */}
+
+			<div
+				className={`relative z-50 border-b border-line/80 backdrop-blur-md ${
+					isOpen ? "bg-paper" : "bg-paper/85"
+				}`}
+			>
 				<div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
 					<div className="flex h-16 items-center justify-between md:h-20">
 						<NavbarLogo onClose={() => setIsOpen(false)} />

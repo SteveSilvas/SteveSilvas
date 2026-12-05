@@ -15,8 +15,10 @@ const NavbarLinksMobile: React.FC<INavbarLinksMobileProps> = ({ isOpen, setIsOpe
 
 	return (
 		<div
-			className={`overflow-hidden bg-paper transition-all duration-300 ease-in-out md:hidden ${
-				isOpen ? "max-h-[32rem] opacity-100" : "max-h-0 opacity-0"
+			className={`bg-paper transition-all duration-300 ease-in-out md:hidden ${
+				isOpen
+					? "max-h-[calc(100dvh-4rem)] overflow-y-auto opacity-100"
+					: "max-h-0 overflow-hidden opacity-0"
 			}`}
 		>
 			<nav className="flex flex-col gap-1 border-t border-line px-5 pb-6 pt-4">
