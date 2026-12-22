@@ -100,7 +100,7 @@ export const projects: Project[] = [
 		title: "Portfólio - Web",
 		description: "Este site, construído para apresentar meus projetos e trajetória.",
 		stack: "Next.js, TypeScript e Tailwind CSS.",
-		redirect: "http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/",
+		redirect: "https://stevesilva.onawe.com.br",
 		live: true,
 	},
 ];
