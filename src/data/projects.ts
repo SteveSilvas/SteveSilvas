@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 
+import competitiverso from "@/assets/projects/competitiverso.png";
 import dialogame from "@/assets/projects/dialogame.png";
 import jogoDaMemoria from "@/assets/projects/jogo_da_memoria.png";
 import geracaoZine from "@/assets/projects/geracao_zine.png";
@@ -16,10 +17,21 @@ export type Project = {
 	description: string;
 	stack: string;
 	redirect: string;
+	download?: string;
 	live?: boolean;
 };
 
 export const projects: Project[] = [
+	{
+		src: competitiverso,
+		title: "Competitiverso - Web & Mobile",
+		description:
+			"Arena digital de jogos de tabuleiro e de mesa: Ludo, dominó, damas, xadrez, truco, pife, tranca, batalha naval e mais. Dá para jogar contra o bot, no mesmo aparelho ou em salas Bluetooth entre celulares.",
+		stack: "React Native, Expo, TypeScript e NativeWind.",
+		redirect: "https://competitiverso.onawe.com.br",
+		download: "https://github.com/SteveSilvas/Competitiverso/releases/latest",
+		live: true,
+	},
 	{
 		src: dialogame,
 		title: "DialoGame - Web",
@@ -88,7 +100,7 @@ export const projects: Project[] = [
 		title: "Portfólio - Web",
 		description: "Este site, construído para apresentar meus projetos e trajetória.",
 		stack: "Next.js, TypeScript e Tailwind CSS.",
-		redirect: "http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/",
+		redirect: "https://stevesilva.onawe.com.br",
 		live: true,
 	},
 ];

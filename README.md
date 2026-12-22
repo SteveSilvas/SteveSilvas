@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamos_conversar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/steve-silva-752563226/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Solicitar_orçamento-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511997681306?text=Ol%C3%A1%20Steve!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto)
 [![E-mail](https://img.shields.io/badge/E--mail-Falar_agora-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:steve.evets00@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver_online-974E34?style=for-the-badge&logo=vercel&logoColor=white)](http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver_online-974E34?style=for-the-badge&logo=vercel&logoColor=white)](https://stevesilva.onawe.com.br)
 
 </div>
 
@@ -105,6 +105,20 @@ Alguns estão no ar — é só clicar e usar.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🎲 Competitiverso
+Arena digital de jogos de tabuleiro e de mesa (**Ludo, dominó, damas, xadrez, truco, pife,
+tranca, batalha naval** e mais): contra o bot, no mesmo aparelho ou em salas Bluetooth
+entre celulares. Roda no navegador e em Android, com **APK** para download antes do
+lançamento na Play Store.
+<br/><sub>React Native · Expo · TypeScript · NativeWind</sub>
+<br/><br/>
+[**Jogar agora →**](https://competitiverso.onawe.com.br) &nbsp;·&nbsp; [**Baixar APK →**](https://github.com/SteveSilvas/Competitiverso/releases/latest) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/Competitiverso)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎮 DialoGame
@@ -163,7 +177,7 @@ narrativas em publicações autorais na web.
 Este site, feito para apresentar meus projetos e minha trajetória profissional.
 <br/><sub>Next.js · TypeScript · Tailwind CSS</sub>
 <br/><br/>
-[**Ver online →**](http://d7jp7yqkx6bqpqxwobivetu0.143.95.190.192.sslip.io/) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/SteveSilvas)
+[**Ver online →**](https://stevesilva.onawe.com.br) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/SteveSilvas)
 
 </td>
 </tr>
