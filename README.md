@@ -249,7 +249,7 @@ Plataforma educacional de **matemática**, com área de aulas e planos de assina
 
 | Período | Empresa | Cargo |
 | --- | --- | --- |
-| **2024 — Atual** | **Grupo GPS** | Analista de Sistemas - Pleno |
+| **2024 — 2026** | **Grupo GPS** | Analista de Sistemas - Pleno |
 | **2022 — 2024** | **Copart Leilões Brasil** | Desenvolvedor de Sistemas - Júnior |
 
 <details>
