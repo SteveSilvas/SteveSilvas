@@ -107,6 +107,18 @@ Alguns estão no ar — é só clicar e usar.
 <tr>
 <td colspan="2" valign="top">
 
+### 📰 Geração Zine
+Plataforma **open-source** para criadores independentes transformarem ideias, arte e
+narrativas em publicações autorais na web.
+<br/><sub>Next.js · TypeScript · Tailwind CSS</sub>
+<br/><br/>
+[**Ver o site →**](https://geracao-zine.vercel.app) &nbsp;·&nbsp; [**Código →**](https://github.com/Geracao-Zine/geracao-zine)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🎲 Competitiverso
 Arena digital de jogos de tabuleiro e de mesa (**Ludo, dominó, damas, xadrez, truco, pife,
 tranca, batalha naval** e mais): contra o bot, no mesmo aparelho ou em salas Bluetooth
@@ -115,18 +127,6 @@ lançamento na Play Store.
 <br/><sub>React Native · Expo · TypeScript · NativeWind</sub>
 <br/><br/>
 [**Jogar agora →**](https://competitiverso.onawe.com.br) &nbsp;·&nbsp; [**Baixar APK →**](https://github.com/SteveSilvas/Competitiverso/releases/latest) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/Competitiverso)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎮 DialoGame
-Jogo educativo que transforma a **alfabetização em brincadeira**: reconhecer letras,
-números, vogais e consoantes. Acessível, responsivo e sem instalar nada.
-<br/><sub>React · TypeScript · Jotai</sub>
-<br/><br/>
-[**Jogar agora →**](https://dialo-game.vercel.app) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/dialo-game)
 
 </td>
 <td width="50%" valign="top">
@@ -143,6 +143,16 @@ encontre os pares e marque mais pontos que o adversário.
 <tr>
 <td width="50%" valign="top">
 
+### 🎮 DialoGame
+Jogo educativo que transforma a **alfabetização em brincadeira**: reconhecer letras,
+números, vogais e consoantes. Acessível, responsivo e sem instalar nada.
+<br/><sub>React · TypeScript · Jotai</sub>
+<br/><br/>
+[**Jogar agora →**](https://dialo-game.vercel.app) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/dialo-game)
+
+</td>
+<td width="50%" valign="top">
+
 ### ⭕ Jogo da Velha - Web
 Clássico jogo da velha no navegador, feito para praticar **lógica de programação** e manipulação de DOM.
 <br/><sub>React · TypeScript · HTML · CSS</sub>
@@ -150,6 +160,8 @@ Clássico jogo da velha no navegador, feito para praticar **lógica de programa�
 [**Jogar agora →**](https://stevesilvas.github.io/JogoDaVelha/) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/JogoDaVelha)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ❌ Jogo da Velha - Mobile
@@ -157,18 +169,6 @@ Versão mobile do jogo da velha, com **arquivo .apk** disponível para instalaç
 <br/><sub>React Native · TypeScript</sub>
 <br/><br/>
 [**Ver no GitHub →**](https://github.com/SteveSilvas/JogoDaVelha_Mobile)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📰 Geração Zine
-Plataforma **open-source** para criadores independentes transformarem ideias, arte e
-narrativas em publicações autorais na web.
-<br/><sub>Next.js · TypeScript · Tailwind CSS</sub>
-<br/><br/>
-[**Ver o site →**](https://geracao-zine.vercel.app) &nbsp;·&nbsp; [**Código →**](https://github.com/Geracao-Zine/geracao-zine)
 
 </td>
 <td width="50%" valign="top">

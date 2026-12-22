@@ -23,6 +23,15 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
+		src: geracaoZine,
+		title: "Geração Zine - Web",
+		description:
+			"Plataforma para criadores independentes transformarem ideias, arte e narrativas em publicações autorais.",
+		stack: "Next.js, TypeScript e Tailwind CSS.",
+		redirect: "https://geracaozine.com.br",
+		live: true,
+	},
+	{
 		src: competitiverso,
 		title: "Competitiverso - Web & Mobile",
 		description:
@@ -30,15 +39,6 @@ export const projects: Project[] = [
 		stack: "React Native, Expo, TypeScript e NativeWind.",
 		redirect: "https://competitiverso.onawe.com.br",
 		download: "https://github.com/SteveSilvas/Competitiverso/releases/latest",
-		live: true,
-	},
-	{
-		src: dialogame,
-		title: "DialoGame - Web",
-		description:
-			"Jogo educativo que transforma a alfabetização em brincadeira: reconhecimento de letras, números, vogais e consoantes.",
-		stack: "React, TypeScript, Jotai, HTML e CSS.",
-		redirect: "https://dialo-game.vercel.app",
 		live: true,
 	},
 	{
@@ -51,12 +51,12 @@ export const projects: Project[] = [
 		live: true,
 	},
 	{
-		src: geracaoZine,
-		title: "Geração Zine - Web",
+		src: dialogame,
+		title: "DialoGame - Web",
 		description:
-			"Plataforma para criadores independentes transformarem ideias, arte e narrativas em publicações autorais.",
-		stack: "Next.js, TypeScript e Tailwind CSS.",
-		redirect: "https://geracaozine.com.br",
+			"Jogo educativo que transforma a alfabetização em brincadeira: reconhecimento de letras, números, vogais e consoantes.",
+		stack: "React, TypeScript, Jotai, HTML e CSS.",
+		redirect: "https://dialo-game.vercel.app",
 		live: true,
 	},
 	{
