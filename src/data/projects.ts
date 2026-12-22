@@ -2,7 +2,6 @@ import type { StaticImageData } from "next/image";
 
 import competitiverso from "@/assets/projects/competitiverso.png";
 import dialogame from "@/assets/projects/dialogame.png";
-import jogoDaMemoria from "@/assets/projects/jogo_da_memoria.png";
 import geracaoZine from "@/assets/projects/geracao_zine.png";
 import jogoVelhaWeb from "@/assets/projects/jogo_velha_web.png";
 import jogoVelha from "@/assets/projects/jogo_velha.png";
@@ -41,16 +40,6 @@ export const projects: Project[] = [
 		redirect: "https://competitiverso.onawe.com.br",
 		source: "https://github.com/SteveSilvas/Competitiverso",
 		download: "https://github.com/SteveSilvas/Competitiverso/releases/latest",
-		live: true,
-	},
-	{
-		src: jogoDaMemoria,
-		title: "Jogo da Memória - Web",
-		description:
-			"Jogo da memória para dois jogadores: vire as cartas, encontre os pares e marque mais pontos que o adversário.",
-		stack: "React e TypeScript.",
-		redirect: "https://jogo-da-memoria-react-dun.vercel.app",
-		source: "https://github.com/SteveSilvas/Jogo_da_Memoria_React",
 		live: true,
 	},
 	{
