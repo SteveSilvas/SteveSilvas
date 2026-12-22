@@ -14,7 +14,7 @@ const NavbarLinksDesktop = () => {
 	useEffect(() => {
 		if (pathname !== "/") return;
 
-		const sectionIds = ["projetos", "experiencia", "formacao", "habilidades"];
+		const sectionIds = ["experiencia", "formacao", "habilidades"];
 		const sections = sectionIds
 			.map((id) => document.getElementById(id))
 			.filter((element): element is HTMLElement => element !== null);
@@ -39,11 +39,9 @@ const NavbarLinksDesktop = () => {
 	return (
 		<nav className="hidden items-center gap-1 md:flex lg:gap-2">
 			{navItems.map((item) => {
-				const isActive =
-					pathname === item.page ||
-					(item.section
-						? pathname === "/" && activeSection === item.section
-						: pathname === item.href);
+				const isActive = item.section
+					? pathname === "/" && activeSection === item.section
+					: pathname === item.href;
 
 				return (
 					<Link
