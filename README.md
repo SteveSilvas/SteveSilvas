@@ -117,7 +117,7 @@ narrativas em publicações autorais na web.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🎲 Competitiverso
 Arena digital de jogos de tabuleiro e de mesa (**Ludo, dominó, damas, xadrez, truco, pife,
@@ -127,16 +127,6 @@ lançamento na Play Store.
 <br/><sub>React Native · Expo · TypeScript · NativeWind</sub>
 <br/><br/>
 [**Jogar agora →**](https://competitiverso.onawe.com.br) &nbsp;·&nbsp; [**Baixar APK →**](https://github.com/SteveSilvas/Competitiverso/releases/latest) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/Competitiverso)
-
-</td>
-<td width="50%" valign="top">
-
-### 🃏 Jogo da Memória
-Jogo da memória para **dois jogadores** (ou contra o computador): vire as cartas,
-encontre os pares e marque mais pontos que o adversário.
-<br/><sub>React · TypeScript</sub>
-<br/><br/>
-[**Jogar agora →**](https://jogo-da-memoria-react-dun.vercel.app) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/Jogo_da_Memoria_React)
 
 </td>
 </tr>
