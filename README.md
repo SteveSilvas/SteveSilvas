@@ -105,6 +105,20 @@ Alguns estão no ar — é só clicar e usar.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🎲 Competitiverso
+Arena digital de jogos de tabuleiro e de mesa (**Ludo, dominó, damas, xadrez, truco, pife,
+tranca, batalha naval** e mais): contra o bot, no mesmo aparelho ou em salas Bluetooth
+entre celulares. Roda no navegador e em Android, com **APK** para download antes do
+lançamento na Play Store.
+<br/><sub>React Native · Expo · TypeScript · NativeWind</sub>
+<br/><br/>
+[**Jogar agora →**](https://competitiverso.onawe.com.br) &nbsp;·&nbsp; [**Baixar APK →**](https://github.com/SteveSilvas/Competitiverso/releases/latest) &nbsp;·&nbsp; [**Código →**](https://github.com/SteveSilvas/Competitiverso)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎮 DialoGame
