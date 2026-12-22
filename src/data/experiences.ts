@@ -11,7 +11,7 @@ export const experiences: Experience[] = [
 		role: "Analista de Sistemas - Pleno",
 		technologies:
 			"C#, .NET Core, Postgres, Visual Studio, Visual Studio Code, Git, GitHub, JavaScript, TypeScript, React, Postman, Azure",
-		date: "2024 - Atual",
+		date: "2024 - 2026",
 	},
 	{
 		company: "Copart Leilões Brasil",
